@@ -3,7 +3,7 @@ package primerProgramaEclipse;
 public class Main {
 
 	public static void main(String[] args) {
-		// --- DADES ---
+		// --- DADES personals  ---
         System.out.println("Nom i Cognoms: Daniel Gallego Prado");
         System.out.println("Presentació: Soc estudiant de programació i tinc de tornar a fer aquest treball");
         System.out.println("M'agraden les birres.");
